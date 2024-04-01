@@ -25,9 +25,9 @@ Class number + [.Cutter numbe](https://www.loc.gov/aba/publications/FreeCSM/G063
 [Identifying Call Number Errors](https://docs.google.com/document/d/1IGojnIIKOw_K3VS_EeflVu1BBlbpWCjYp1TLJ9M_J_c/edit)
 ### 4. Copy Cataloging
 [Copy cataloging procedures](https://docs.google.com/document/d/1mDclzId4lIAeHf1ANbApI2sW1jtcUjqqClBus4u3g9o/edit)
-Creating holdings and item records-Alma Inventory
+* Creating holdings and item records-Alma Inventory
+* Fulfillment: work orders, item status and post-cataloging processing
 
-Fulfillment: work orders, item status and post-cataloging processing
 [Identify best matching record](https://docs.google.com/document/d/1l5YyPIJ16i3zLjEwmRzZ3f8MI8z-Nm6B/edit#)
 
 ### 5. Chinese Cataloging Guidelines and best practices
