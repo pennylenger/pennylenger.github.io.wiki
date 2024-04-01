@@ -7,7 +7,7 @@ My name is Penny Sun, a second-year Master of Library and Information Science st
 * Friday: 9:00am-10:30am 1:00pm-3:30pm
 
 ## Location
-* 4th floor, Sullzo library
+* 4th Floor, Suzzallo Library
 ## Cataloging Resources
 
 ### 1. Understanding MARC
