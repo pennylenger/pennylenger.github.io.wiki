@@ -1,6 +1,6 @@
 Welcome to the pennylenger.github.io wiki!
 # 2024 DIRECTED FIELDWORK
-## Cataloging Student Assistant Training Checklist
+## Cataloging Resources
 ### 1. Understanding MARC
 [What is a MARC record? And why is it important?](https://www.loc.gov/marc/umb/um01to06.html)
 [Basic Cataloging Terminologies](https://drive.google.com/file/d/1ySGUM9wyDZ4lynlT-W5sxvbGVHE8SvTz/view?usp=sharing)
