@@ -2,6 +2,7 @@
 My name is Penny Sun, a second-year Master of Library and Information Science student at the University of Washington, Seattle. This page documents my directed fieldwork for the spring quarter of 2024. I am doing Chinese materials cataloging with the UW Library. My work involves performing descriptive, subject, and genre/form cataloging and classification of various types of monographs. I apply Resource Description and Access, LC-PCC Policy Statements, Library of Congress classification, Library of Congress subject headings and genre/form terms, and MARC21  in my cataloging endeavors.
 
 ## Working Schedule
+03/25/2024-5/31/2024
 * Monday: 9:00am-12:00pm
 * Thursday: 9:00am-12:00pm
 * Friday: 9:00am-10:30am 1:00pm-3:30pm
