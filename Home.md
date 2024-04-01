@@ -1,6 +1,14 @@
-Welcome to the pennylenger.github.io wiki!
-# 2024 DIRECTED FIELDWORK
+# 2024 Spring Directed FieldWork
+My name is Penny Sun, a second-year Master of Library and Information Science student at the University of Washington, Seattle. This page documents my directed fieldwork for the spring quarter of 2024. I am doing Chinese materials cataloging with the UW Library. My work involves performing descriptive, subject, and genre/form cataloging and classification of various types of monographs. I apply Resource Description and Access, LC-PCC Policy Statements, Library of Congress classification, Library of Congress subject headings and genre/form terms, and OCLC MARC  in my cataloging endeavors.
+
+## Working Schedule
+* Monday: 9:00am-12:00pm
+* Thursday: 9:00am-12:00pm
+* Friday: 9:00am-10:30am 1:00pm-3:30pm
+
+
 ## Cataloging Resources
+
 ### 1. Understanding MARC
 [What is a MARC record? And why is it important?](https://www.loc.gov/marc/umb/um01to06.html)
 
