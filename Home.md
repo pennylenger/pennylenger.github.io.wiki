@@ -5,7 +5,7 @@ My name is Penny Sun, a second-year Master of Library and Information Science st
 03/25/2024-5/31/2024
 * Monday: 9:00am-12:00pm
 * Thursday: 9:00am-12:00pm
-* Friday: 9:00am-10:30am 1:00pm-3:30pm
+* Friday: 1:00pm-5:00pm
 
 ## Location
 * 4th Floor, Suzzallo Library
