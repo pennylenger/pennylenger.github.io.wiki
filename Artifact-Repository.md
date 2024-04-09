@@ -1,5 +1,7 @@
-# Learning Outcomes Agreement
-(I will put it here after finishing it with my supervisor.)
+# [Learning Outcomes Agreement](https://docs.google.com/document/d/1-OCubICZlJck8-57dlVe1Y2TEl8Jq_RM/edit)
+
+
+***
 
 ## OCLC # for bib record
 
