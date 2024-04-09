@@ -10,4 +10,4 @@ Additionally, institutional rules and workflows are also complicated. This week,
 
 Based on these reflections, I believe that learning by doing is the most effective method. It's easier to grasp concepts through hands-on practice. Additionally, practice makes perfect. Incremental improvements lead to qualitative changes, and constant reflection and summarization enhance learning efficiency.
 
-In conclusion, the week is a good start and I can do better by practice more.
+In conclusion, the week is a good start and I can do better by more practice.
