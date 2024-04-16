@@ -1,1 +1,6 @@
-# 3
+
+This week I continued cataloging and performing original cataloging on the poetry manuscripts of Lu Xun. This is a book that requires cataloging from scratch. My main challenge lies in determining the call numbers. Although I learned about subject analysis and classification numbers in my cataloging class, I still found it difficult to start in the actual process. I am very grateful to Jian for guiding me through ClassWeb. I was amazed to find that almost all well-known authors under literature have their own classification numbers. This makes the subject analysis and classification of literature relatively easier.
+
+Although I have only been cataloging for three weeks, based on my experience during this time, I passed the interview for the Chinese cataloger position at Indiana University and received an offer. First and foremost, I am deeply grateful to Jian. She took me to the CEAL annual conference in Seattle in March this year, where I met catalogers from East Asian libraries across the United States. A cataloger from Indiana University told me they were hiring, and later she was one of the interviewers. Secondly, Crystal, my supervisor for the MARC to RDA project at UW Libraries, wrote me an excellent letter of recommendation. Crystal happens to be on the PCC Identity Management Advisory Committee as the co-chair of the Cataloging head at IU.
+
+DFW is a great networking opportunity and a chance to gain practical work experience. I will make sure to make the most of this opportunity.
