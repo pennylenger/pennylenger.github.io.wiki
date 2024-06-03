@@ -58,8 +58,7 @@ Date | Title | OCLC # | status | online save file #
 ### CEAL annual conference
 ![IMG_7709](https://github.com/pennylenger/pennylenger.github.io/assets/119768367/7d636e0d-7672-49c9-baba-64b4d49562db)
 
-### My presentation on emerging trends in cataloging. I haven't finished it.
-[Linked data PPT.pdf](https://github.com/user-attachments/files/15528529/Linked.data.PPT.pdf)
+
 
 ### I graduated!!!
 
